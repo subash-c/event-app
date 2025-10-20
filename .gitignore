@@ -1,0 +1,57 @@
+############################
+# Environment & Secrets
+############################
+.env
+.env.*
+
+############################
+# Go Build / Temp Artifacts
+############################
+bin/
+tmp/
+tmp/**
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+*.prof
+build-errors.log
+
+############################
+# Local Databases (do not commit data)
+############################
+data.db
+*.db
+*.db-journal
+
+############################
+# Generated Swagger (keep docs.go, ignore large JSON/YAML if desired)
+############################
+docs/swagger.json
+docs/swagger.yaml
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# IDE / Editor
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# OS Junk
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Dependency Vendor (uncomment if you run `go mod vendor` and don't want to commit)
+# vendor/
+
