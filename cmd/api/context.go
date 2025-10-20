@@ -7,7 +7,7 @@ import (
 )
 
 
-func (app *application) GzzetUserFromContext(c *gin.Context) *database.User {
+func (app *application) GetUserFromContext(c *gin.Context) *database.User {
 	userInterface, exists := c.Get("user")
 	if !exists {
 		return &database.User{}
